@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Viator Auto Extractor",
+  "version": "1.0.0",
+  "description": "Auto search, extract, paginate, and export on Viator.",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["https://www.viator.com/*", "https://*.viator.com/*"],
+  "action": {
+    "default_title": "Viator Auto",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.viator.com/*", "https://*.viator.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
